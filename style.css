@@ -1,0 +1,127 @@
+:root {
+    --primary: #ff4d6d;
+    --soft-pink: #ffb3c1;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #fff5f7;
+    font-family: 'Montserrat', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    overflow-x: hidden;
+}
+
+/* Soft animated background */
+.overlay {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: radial-gradient(circle at center, #fff5f7 0%, #ffe4e9 100%);
+    z-index: -1;
+}
+
+.mobile-container {
+    width: 100%;
+    max-width: 400px;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.main-title {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 300;
+    font-size: 1.5rem;
+    color: #555;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+}
+
+.main-title span {
+    font-family: 'Great Vibes', cursive;
+    font-size: 3.5rem;
+    color: var(--primary);
+    display: block;
+    margin-top: 10px;
+}
+
+/* Polished Polaroid */
+.photo-wrapper {
+    perspective: 1000px;
+    margin-bottom: 40px;
+}
+
+.polaroid {
+    background: white;
+    padding: 12px 12px 35px 12px;
+    box-shadow: 0 15px 45px rgba(0,0,0,0.1);
+    transform: rotate(-2deg);
+    border-radius: 4px;
+    animation: floating 4s ease-in-out infinite;
+}
+
+@keyframes floating {
+    0%, 100% { transform: rotate(-2deg) translateY(0); }
+    50% { transform: rotate(1deg) translateY(-10px); }
+}
+
+.polaroid img {
+    width: 100%;
+    border-radius: 2px;
+}
+
+.handwriting {
+    font-family: 'Great Vibes', cursive;
+    font-size: 1.8rem;
+    color: #777;
+    margin-top: 15px;
+}
+
+/* Luxury Button */
+button {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 16px 32px;
+    border-radius: 50px;
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    box-shadow: 0 10px 25px rgba(255, 77, 109, 0.4);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Glassmorphism Letter */
+.glass-card {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    padding: 30px;
+    border-radius: 25px;
+    margin-top: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+    animation: fadeInUp 1s ease forwards;
+}
+.text{
+    font-size: 1rem;
+    color: #555;
+    line-height: 1.6;
+    margin-top: 15px;
+    font-family: Bayon;
+}
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.glass-card h2 { font-family: 'Great Vibes', cursive; color: var(--primary); font-size: 2rem; }
+.glass-card p { line-height: 1.8; margin: 15px 0; font-size: 0.95rem; color: #444; }
+.signature { font-family: 'Great Vibes', cursive; font-size: 1.8rem !important; }
+
+.hidden { display: none; }
